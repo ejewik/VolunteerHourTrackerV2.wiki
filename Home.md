@@ -9,7 +9,7 @@ A normal user will open this app when they need to record their hours volunteere
 ​
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
+Entry Model
 ​
 ## Views
 * hourTableViewCell
@@ -23,9 +23,11 @@ A normal user will open this app when they need to record their hours volunteere
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- Implement Core Data usage
-- Implement table view controller - implement add new entries, deleting old entries
-- Implement create entry view controller - implement all text fields/pickers (research making them "invisible"), make organization/description optional fields
+
+- Tuesday: 10 - 12: Set up constraints for CreateEntryViewController and learn how to delegate information from CreateEntryViewController to HoursTableViewController through pickers and implement
+- Tuesday: 1 - 2:30: class
+- Tuesday: 2:30 - 5: Implement Entry model for total hour count and create CoreDataHelper file, and implement total hour count
+- Wednesday: 9 - 12: Enable user to edit and delete entries and implement hour subtotals (graph or collection view?)
 
 ​
 ## Week 5 - Finish Features
