@@ -9,16 +9,25 @@ A normal user will open this app when they need to record their hours volunteere
 ​
 # Technical
 ## Models
-Entry Model
+HourEntry Model
+DonationEntry Model
 ​
 ## Views
 * hourTableViewCell
+* hourDonationCollectionView
+* calendarView
+* statsView?
 ​
 ## Controllers
-* hourLogViewController and createEntryViewController
+* hourLogViewController and createHourEntryViewController
+* donationLogViewController and createDonationEntryViewController
+* hourTabBarController
+* calendarViewController
+* statisticsViewController
 ## Other
 * CoreDataHelper
 * Date+convertToString
+
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
@@ -28,21 +37,30 @@ Entry Model
 - Tuesday: 1 - 2:30: class
 - Tuesday: 2:30 - 5: Implement Entry model for total hour count and create CoreDataHelper file, and implement total hour count
 - Wednesday: 9 - 12: Enable user to edit and delete entries and implement hour subtotals (graph or collection view?)
+- Thursday: 9 - 12: Implement donation table view controller and collection view 
+- Thursday: 2:30 - 5: Implement create donation view controller
+- Friday: 9 - 12: Implement tab bar view controller and start researching calendar view controller
 
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- Implement updating total hours on table view controller (and subtracting upon deleting an entry/editing an entry)
-- Fill the date picker/time picker text fields with current date/time upon user input 
-- Implement dropdown based on previous organization/club input
-- Implement hour subtotal view controller (bar graph??)
+- Monday: 9 - 12: Continue working on calendarViewController
+- Monday: 2:30 - 5: Continue working on calendarViewController
+- Tuesday: 9 - 12: implement logic for calendarViewController 
+- Tuesday: 2:30 - 5: start implementing statisticsViewController
+- Wednesday: 9 - 12: research and work on statisticsViewController
+- Thursday: 2:30 - 5: implement logic for statisticsViewController
+- Friday: 9 - 12: implement logic for statisticsViewController
+- Friday: 2:30 - 5: finish logic for statisticsViewController
 
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
-- Edit UI for table view controller, entry view controller, subtotal view controller
-- Find image for app icon
-- Fix bugs
+- Monday: 9 - 12: Polish UI + fix constraints for hourLogViewController 
+- Monday: 2:30 - 5: Polish UI + fix constraints for donationLogViewController and createHourEntryViewController
+- Tuesday: 9 - 12: Polish UI + fix constraints for calendarViewController
+- Tuesday: 2:30 - 5: Polish UI + fix constraints for statisticsViewController
+extra features? filter function?
 
 
 
